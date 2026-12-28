@@ -29,20 +29,13 @@
 <table>   
   <tc>
     <td>
-<img width="900" height="550" alt="Front Copper" src="https://github.com/Gusus169/Quicky-Clicky/blob/main/assets/Front_copper.png" />
+<img width="250" height="750" alt="Front Copper" src="https://github.com/Gusus169/Quicky-Clicky/blob/main/assets/Front_copper.png" />
         </td>
      <td>
-<img width="900" height="550" alt="Back Copper" src="https://github.com/Gusus169/Quicky-Clicky/blob/main/assets/Back_Copper.png" />
+<img width="250" height="750" alt="Back Copper" src="https://github.com/Gusus169/Quicky-Clicky/blob/main/assets/Back_Copper.png" />
  </td>
   </tc>
   </table>
-
-
-
-
-
-
-
 
 
 
