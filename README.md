@@ -37,7 +37,7 @@ Quick Clicky is a quick, fun project inspired by the infamous clickies spread al
 - **USB-C**
 - **CH552G** Microcontroller
 - **RGB LEDs** – Three individually addressable LEDs, one below each switch, capable of independent animations.
-- **Separate single-color LEDs** - Present below each switch, powered by a Coin Battery; Turned off when USB is plugged in.
+- **Separate single-color LEDs** – One below each switch, powered by a coin cell. These turn off when USB is plugged in.
   
 
 <div align="center">
@@ -82,7 +82,7 @@ Quick Clicky is a quick, fun project inspired by the infamous clickies spread al
 |USB_C_Receptacle_USB2.0_14P (USB-C)|J1|C165948|1|0.87|[Link](https://www.lcsc.com/product-detail/C165948.html)|
 |SW_Push (Keyboard Switches)|SW1,SW2,SW3|-|3|~5-10|[Link](https://www.aliexpress.us/item/3256812278064118.html)|
 |Keycaps | - |-|3|2.75 |[Link](https://www.aliexpress.us/item/3256813669348584.html)|
-|CR 1220 Coin Battery | - |-|1|3.08  |[Link](https://www.aliexpress.us/item/3256813669348584.html)|
+|CR1220 coin cell | - |-|1|3.08  |[Link](https://www.aliexpress.us/item/3256813669348584.html)|
 |PCB|-|-|-|4.10|[Link](https://cart.jlcpcb.com/)|
 ||||Total Cost|~$20.47-25.47|
 
