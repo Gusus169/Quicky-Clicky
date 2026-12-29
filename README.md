@@ -1,7 +1,12 @@
 <div align="center">
 
-# Quicky-Clicky
+# **Quicky-Clicky**
 
+</div>
+
+Quick Clicky is a quick, fun project inspired by the infamous clickies spread all over my high school. However, unlike those, my project has some functions along with aesthetics. The project is in a keychain form factor equipped with a microcontroller, enabling the switches to have a function. The scope of this project was to be Quick, fun, and cheap. 
+
+<div align="center">
 
 <img width="1000" height="750" alt="Banner" src="https://github.com/Gusus169/Quicky-Clicky/blob/main/assets/Render5.png" />
 
@@ -20,6 +25,24 @@
   </tc>
   </table>
 
+  
+
+   
+## **Key Features**
+
+</div>
+
+- **Keychain form factor** - The goal was to make it as compact as possible, so it used just a tiny bit more space than the three switches themselves)
+- **3 Customisable switches** [e.g., Ctrl+C, Ctrl+V & Enter]
+- **USB-C**
+- **CH552G** Microcontroller
+- **RGB LEDs** - 3 Individual Below each switch; Capable for indipendent animations
+- **Separate single-color LEDs** - Present below each switch, powered by a Coin Battery; Turned off when USB is plugged in.
+  
+
+<div align="center">
+
+  
 ## Schematic
 
 <img width="1000" height="750" alt="Schematic" src="https://github.com/Gusus169/Quicky-Clicky/blob/main/assets/Schematic.png" />
@@ -58,7 +81,8 @@
 |MY-1220-03-R (Battery Holder)|U2|C964819|1|0.73|[Link](https://www.lcsc.com/product-detail/C964819.html)|
 |USB_C_Receptacle_USB2.0_14P (USB-C)|J1|C165948|1|0.87|[Link](https://www.lcsc.com/product-detail/C165948.html)|
 |SW_Push (Keyboard Switches)|SW3,SW2,SW2||1|~5-10|[Link](https://www.aliexpress.us/item/3256812278064118.html)|
-||||Total Cost|~$10.54-15.54|
+|PCB||||4.10|[Link](https://cart.jlcpcb.com/)|
+||||Total Cost|~$14.64-19.64|
 
 
 
