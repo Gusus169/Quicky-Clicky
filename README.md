@@ -80,11 +80,11 @@ Quick Clicky is a quick, fun project inspired by the infamous clickies spread al
 |SK6812MINI-E RGB LED|LED1,LED2,LED3|C5149201|3|0.41|[Link](https://www.lcsc.com/product-detail/C5149201.html)|
 |MY-1220-03-R (Battery Holder)|U2|C964819|1|0.73|[Link](https://www.lcsc.com/product-detail/C964819.html)|
 |USB_C_Receptacle_USB2.0_14P (USB-C)|J1|C165948|1|0.87|[Link](https://www.lcsc.com/product-detail/C165948.html)|
-|SW_Push (Keyboard Switches)|SW1,SW2,SW3|-|3|~5-10|[Link](https://www.aliexpress.us/item/3256812278064118.html)|
+|SW_Push (Keyboard Switches)|SW1,SW2,SW3|-|3|6.77 |[Link](https://www.aliexpress.us/item/3256812278064118.html)|
 |Keycaps | - |-|3|2.75 |[Link](https://www.aliexpress.us/item/3256813669348584.html)|
 |CR1220 coin cell | - |-|1|3.08  |[Link](https://www.aliexpress.us/item/3256813669348584.html)|
 |PCB|-|-|-|4.10|[Link](https://cart.jlcpcb.com/)|
-||||Total Cost|~$20.47-25.47|
+||||Total Cost|$22.24|
 
 
 
